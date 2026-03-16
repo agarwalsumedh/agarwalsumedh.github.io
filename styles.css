@@ -1,0 +1,45 @@
+body {
+    width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px 20px 20px;
+    border: 3px solid black;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: #FFEFEA;
+    text-align: left;
+}
+
+h1 {
+    margin: 0;
+    padding: 20px;
+    color: black;
+    text-align: center;
+}
+
+h2 {
+    padding: 10px 0;
+    color: #333;
+}
+
+h3 {
+    padding: 8px 0;
+    color: #555;
+}
+
+nav {
+    text-align: left;
+    padding: 10px 0;
+    border-bottom: 2px solid black;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    margin: 10px 0;
+    align
+}
+
+a {
+    color: #FF0000;
+}
